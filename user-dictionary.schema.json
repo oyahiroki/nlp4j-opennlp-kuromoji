@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NLP4J Japanese User Dictionary",
+  "description": "JSON-based Japanese user dictionary for NLP4J.",
+  "type": "object",
+  "required": [
+    "entries"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0",
+      "default": "1.0"
+    },
+    "language": {
+      "type": "string",
+      "const": "ja",
+      "default": "ja"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "word",
+          "reading"
+        ],
+        "properties": {
+          "word": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "lex": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S",
+            "description": "Defaults to word if omitted."
+          },
+          "reading": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "pos": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S",
+            "default": "名詞"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "language": "ja",
+  "entries": [
+    {
+      "word": "令和",
+      "reading": "レイワ",
+      "pos": "名詞"
+    },
+    {
+      "word": "米騒動",
+      "lex": "米騒動X",
+      "reading": "コメソウドウ",
+      "pos": "名詞"
+    },
+    {
+      "word": "生成AI",
+      "reading": "セイセイエーアイ",
+      "pos": "名詞"
+    }
+  ]
+}
