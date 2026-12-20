@@ -10,7 +10,7 @@ public class KuromojiAnnotatorExample {
 
 	public static void main(String[] args) {
 
-		Document doc = Document.of("自動車が故障した。");
+		opennlp.tools.document.Document doc = Document.of("自動車が故障した。");
 
 		doc = new KuromojiAnnotator().annotate(doc);
 

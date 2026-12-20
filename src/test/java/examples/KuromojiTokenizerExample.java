@@ -3,13 +3,12 @@ package examples;
 import java.util.Arrays;
 
 import nlp4j.opennlp.kuromoji.KuromojiTokenizer;
-import opennlp.tools.tokenize.Tokenizer;
 
 public class KuromojiTokenizerExample {
 
 	public static void main(String[] args) {
 
-		Tokenizer tokenizer = new KuromojiTokenizer();
+		opennlp.tools.tokenize.Tokenizer tokenizer = new KuromojiTokenizer();
 
 		String[] tokens = tokenizer.tokenize("自動車が故障した。");
 
